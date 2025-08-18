@@ -1,7 +1,7 @@
 export interface MovieDetail {
     adult:                 boolean;
     backdrop_path:         string;
-    belongs_to_collection: null;
+    belongs_to_collection: BelongsToCollection;
     budget:                number;
     genres:                Genre[];
     homepage:              string;
@@ -15,7 +15,7 @@ export interface MovieDetail {
     poster_path:           string;
     production_companies:  ProductionCompany[];
     production_countries:  ProductionCountry[];
-    release_date:          Date;
+    release_date:          string;
     revenue:               number;
     runtime:               number;
     spoken_languages:      SpokenLanguage[];
@@ -25,6 +25,14 @@ export interface MovieDetail {
     video:                 boolean;
     vote_average:          number;
     vote_count:            number;
+    videos:                Videos;
+}
+
+export interface BelongsToCollection {
+    id:            number;
+    name:          string;
+    poster_path:   string;
+    backdrop_path: string;
 }
 
 export interface Genre {
@@ -32,15 +40,16 @@ export interface Genre {
     name: string;
 }
 
+
 export interface ProductionCompany {
     id:             number;
     logo_path:      null | string;
     name:           string;
-    origin_country: string;
+    origin_country: string[];
 }
 
 export interface ProductionCountry {
-    iso_3166_1: string;
+    iso_3166_1: string[];
     name:       string;
 }
 
@@ -48,4 +57,21 @@ export interface SpokenLanguage {
     english_name: string;
     iso_639_1:    string;
     name:         string;
+}
+
+export interface Videos {
+    results: Result[];
+}
+
+export interface Result {
+    iso_639_1:    string;
+    iso_3166_1:   string[];
+    name:         string;
+    key:          string;
+    site:         string;
+    size:         number;
+    type:         string;
+    official:     boolean;
+    published_at: Date;
+    id:           string;
 }
