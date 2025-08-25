@@ -1,6 +1,12 @@
-import { useNavigate } from "react-router-dom";
+
 import { useMovies } from "../hooks/useMovies"
 import { CardMovieComponent } from "../components/features/movie/CardMovieComponent";
+import { UserProfile } from "../anotaciones/UserProfile";
+import { SearchInput } from "../anotaciones/SearchInput";
+import { FetchApi } from "../anotaciones/FetchApi";
+import { FormTypescript } from "../anotaciones/FormTypescript";
+import { KeyEvents } from "../anotaciones/KeyEvents";
+import { DragAndDrop } from "../anotaciones/DragAndDrop";
 
 
 export const HomePage = () => {
@@ -22,7 +28,7 @@ export const HomePage = () => {
       className="container mx-auto p-4"
     >
 
-      {/* Hero */}
+      {/* Hero
 
       <section className="w-full h-[400px] bg-gray-600 rounded-lg mb-4 flex justify-between items-center p-4 flex-wrap
       ">
@@ -50,8 +56,23 @@ export const HomePage = () => {
             <CardMovieComponent key={movie.id} movie={movie}/>
           ))
         }
-      </div>
+      </div> */}
 
+      {/* <UserProfile/> */}
+      {/* <SearchInput/> */}
+      {/* <FetchApi/> */}
+      {/* <FormTypescript/> */}
+      {/* <KeyEvents/> */}
+      <DragAndDrop
+        customStyles={{
+          boxShadow: "0 4px 8px rgba(0, 0, 0, 0.2)",
+          border: "1px solid #eee",
+          borderRadius: "8px",
+          padding: "20px",
+          marginTop: "20px",
+        }}
+      />
+      
     </div>
   )
 }
