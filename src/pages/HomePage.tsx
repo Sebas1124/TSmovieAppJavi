@@ -7,6 +7,8 @@ import { FetchApi } from "../anotaciones/FetchApi";
 import { FormTypescript } from "../anotaciones/FormTypescript";
 import { KeyEvents } from "../anotaciones/KeyEvents";
 import { DragAndDrop } from "../anotaciones/DragAndDrop";
+import { UseRefComponent } from "../anotaciones/UseRefComponent";
+import { UseMemoComponent } from "../anotaciones/useMemoComponent";
 
 
 export const HomePage = () => {
@@ -63,7 +65,7 @@ export const HomePage = () => {
       {/* <FetchApi/> */}
       {/* <FormTypescript/> */}
       {/* <KeyEvents/> */}
-      <DragAndDrop
+      {/* <DragAndDrop
         customStyles={{
           boxShadow: "0 4px 8px rgba(0, 0, 0, 0.2)",
           border: "1px solid #eee",
@@ -71,7 +73,9 @@ export const HomePage = () => {
           padding: "20px",
           marginTop: "20px",
         }}
-      />
+      /> */}
+      {/* <UseRefComponent/> */}
+      {/* <UseMemoComponent/> */}
       
     </div>
   )
